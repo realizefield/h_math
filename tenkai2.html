@@ -274,5 +274,10 @@ function toggleReview(){var key='tenkai2';try{var d=JSON.parse(localStorage.getI
 function updateReviewBtn(r){document.getElementById('reviewIcon').innerText=r?'★':'☆';document.getElementById('reviewText').innerText=r?'復習リストに追加済み':'復習リストに追加';document.getElementById('reviewBtn').style.background=r?'#e74c3c':'#f39c12';}
 (function(){var key='tenkai2';try{var d=JSON.parse(localStorage.getItem('study_'+key)||'{"count":0,"review":false}');updateReviewBtn(d.review||false);}catch(e){}})();
 </script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.css">
+<script src="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.js"></script>
+<script src="vxh/tenkai2.js?v=1"></script>
+<script src="vxh/vx-h.js?v=1"></script>
+<script>VXH_sel();</script>
 </body>
 </html>

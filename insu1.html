@@ -116,22 +116,22 @@ var PAGES = {
     tenkai3: {
         prev:'tenkai2.html', prevL:'② (a＋b)³',
         next:'tenkai4.html', nextL:'④ a³±b³',
-        lv:'📘 標準レベル — 1・4項目がマイナスになるパターンをしっかり覚えよう！',
+        lv:'📘 標準レベル — 2・4項目がマイナスになるパターンをしっかり覚えよう！',
         title:'③ (a－b)³ の展開',
         formula:'(a－b)³ ＝ a³<span style="color:#e74c3c">－</span>3a²b＋3ab²<span style="color:#e74c3c">－</span>b³',
-        formulaSub:'1・4項目がマイナス、2・3項目はプラス<br>符号パターン：<strong style="color:#c0392b">＋ － ＋ －</strong>',
-        pointHTML:'<div class="point-box yellow"><h4>💡 (a＋b)³ との違い</h4>(a＋b)³：符号 ＋ ＋ ＋ ＋<br>(a－b)³：符号 ＋ <span style="color:#c0392b">－</span> ＋ <span style="color:#c0392b">－</span>（1・4番目がマイナス）<br>→ b を「－b」として代入すると覚えやすい！</div>'
-                   +'<div class="point-box red"><h4>⚠ よくあるミス</h4>全部プラスにしてしまわない！<br><strong>1番目と4番目は必ずマイナス！</strong></div>',
+        formulaSub:'2・4項目がマイナス、1・3項目はプラス<br>符号パターン：<strong style="color:#c0392b">＋ － ＋ －</strong>',
+        pointHTML:'<div class="point-box yellow"><h4>💡 (a＋b)³ との違い</h4>(a＋b)³：符号 ＋ ＋ ＋ ＋<br>(a－b)³：符号 ＋ <span style="color:#c0392b">－</span> ＋ <span style="color:#c0392b">－</span>（2・4番目がマイナス）<br>→ b を「－b」として代入すると覚えやすい！</div>'
+                   +'<div class="point-box red"><h4>⚠ よくあるミス</h4>全部プラスにしてしまわない！<br><strong>2番目と4番目は必ずマイナス！</strong></div>',
         example:{q:'(x－2)³ を展開しなさい。',steps:[
             {c:'green', t:'STEP 1 — a, b を確認', b:'a ＝ x，b ＝ <strong style="color:#c0392b">2</strong>'},
             {c:'blue',  t:'STEP 2 — 各項を計算（符号に注意）', b:'＋a³ ＝ x³<br><span style="color:#c0392b">－</span>3a²b ＝ <span style="color:#c0392b">－</span>3×x²×2 ＝ <span style="color:#c0392b">－6x²</span><br>＋3ab² ＝ 3×x×4 ＝ ＋12x<br><span style="color:#c0392b">－</span>b³ ＝ <span style="color:#c0392b">－</span>2³ ＝ <span style="color:#c0392b">－8</span>'},
             {c:'orange',t:'STEP 3 — まとめて答え', b:'<strong style="font-size:1.15em;color:#1a5276">x³<span style="color:#c0392b">－</span>6x²＋12x<span style="color:#c0392b">－</span>8</strong>'},
-            {c:'green', t:'STEP 4 — 符号チェック', b:'符号 ＋ <span style="color:#c0392b">－</span> ＋ <span style="color:#c0392b">－</span> ✓（1・4番目がマイナス）'},
+            {c:'green', t:'STEP 4 — 符号チェック', b:'符号 ＋ <span style="color:#c0392b">－</span> ＋ <span style="color:#c0392b">－</span> ✓（2・4番目がマイナス）'},
         ]},
         quizData:[
             {q:'(x－4)³ の定数項は？',choices:['64','－64','16','－16'],ans:1,sol:'定数項 = -b³ = -(4³) = -64（符号マイナス）'},
             {q:'(x－3y)³ の x²y の係数は？',choices:['－3','－6','－9','－27'],ans:2,sol:'-3a²b = -3×x²×3y = -9x²y → 係数は-9'},
-            {q:'(2a－3b)³ の a²b の係数は？',choices:['－36','36','－54','54'],ans:2,sol:'-3×(2a)²×(3b) = -3×4a²×3b = -36a²b … 正：係数=-(3×4×3)=-36，正解は-36'},
+            {q:'(2a－3b)³ の a²b の係数は？',choices:['－36','36','－54','54'],ans:0,sol:'-3×(2a)²×(3b) = -3×4a²×3b = -36a²b → 係数は-36'},
             {q:'(3x－4)³ の x² の係数は？',choices:['－108','108','－36','36'],ans:0,sol:'-3a²b = -3×(3x)²×4 = -3×9x²×4 = -108x² → 係数は-108'},
         ],
         testHTML: function(){
@@ -292,5 +292,10 @@ function ansQuiz(i){
 buildQuiz();
 shMo();
 </script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.css">
+<script src="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.js"></script>
+<script src="vxh/insu1.js?v=1"></script>
+<script src="vxh/vx-h.js?v=1"></script>
+<script>VXH_sel();</script>
 </body>
 </html>
